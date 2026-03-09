@@ -1,3 +1,16 @@
+/**
+ * Vue Router 路由配置
+ * ====================
+ * 定义前端 5 个页面的路由映射：
+ * - /           首页：平台介绍和数据概览
+ * - /schools    院校库：490所院校的浏览和筛选
+ * - /tiaoji     调剂信息：23000+条调剂数据的多维度查询
+ * - /recommend  智能推荐：输入分数和专业，AI匹配推荐院校
+ * - /stats      数据分析：国家线趋势、院校热度、省份分布等图表
+ *
+ * 使用 Vue Router 4 + HTML5 History 模式
+ * 路由懒加载（动态 import）减少首屏加载体积
+ */
 import { createRouter, createWebHistory } from 'vue-router'
 
 const routes = [
