@@ -1,0 +1,4412 @@
+[
+  {
+    "name": "北京大学",
+    "code": "10001",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "中国人民大学",
+    "code": "10002",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "清华大学",
+    "code": "10003",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "北京航空航天大学",
+    "code": "10006",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "北京理工大学",
+    "code": "10007",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "中国农业大学",
+    "code": "10019",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "北京师范大学",
+    "code": "10027",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "中央民族大学",
+    "code": "10052",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "南开大学",
+    "code": "10055",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "天津大学",
+    "code": "10056",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "大连理工大学",
+    "code": "10141",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "东北大学",
+    "code": "10145",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "吉林大学",
+    "code": "10183",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "哈尔滨工业大学",
+    "code": "10213",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "复旦大学",
+    "code": "10246",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "同济大学",
+    "code": "10247",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "上海交通大学",
+    "code": "10248",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "华东师范大学",
+    "code": "10269",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "南京大学",
+    "code": "10284",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "东南大学",
+    "code": "10286",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "浙江大学",
+    "code": "10335",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "中国科学技术大学",
+    "code": "10358",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "厦门大学",
+    "code": "10384",
+    "province": "福建",
+    "city": "厦门",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "山东大学",
+    "code": "10422",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "中国海洋大学",
+    "code": "10423",
+    "province": "山东",
+    "city": "青岛",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "武汉大学",
+    "code": "10486",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "华中科技大学",
+    "code": "10487",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "湖南大学",
+    "code": "10532",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "中南大学",
+    "code": "10533",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "中山大学",
+    "code": "10558",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "华南理工大学",
+    "code": "10561",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "四川大学",
+    "code": "10610",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "重庆大学",
+    "code": "10611",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "电子科技大学",
+    "code": "10614",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "西安交通大学",
+    "code": "10698",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "西北工业大学",
+    "code": "10699",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "兰州大学",
+    "code": "10730",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "国防科技大学",
+    "code": "90002",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "西北农林科技大学",
+    "code": "10712",
+    "province": "陕西",
+    "city": "杨凌",
+    "region": "A",
+    "level": "985",
+    "website": ""
+  },
+  {
+    "name": "北京交通大学",
+    "code": "10004",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京工业大学",
+    "code": "10005",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京科技大学",
+    "code": "10008",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京化工大学",
+    "code": "10010",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京邮电大学",
+    "code": "10013",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京林业大学",
+    "code": "10022",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京中医药大学",
+    "code": "10026",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京外国语大学",
+    "code": "10030",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国传媒大学",
+    "code": "10033",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中央财经大学",
+    "code": "10034",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "对外经济贸易大学",
+    "code": "10036",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京体育大学",
+    "code": "10043",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国政法大学",
+    "code": "10053",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "华北电力大学",
+    "code": "10054",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国矿业大学(北京)",
+    "code": "10028",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国石油大学(北京)",
+    "code": "10029",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国地质大学(北京)",
+    "code": "10031",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "河北工业大学",
+    "code": "10080",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "太原理工大学",
+    "code": "10112",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "内蒙古大学",
+    "code": "10126",
+    "province": "内蒙古",
+    "city": "呼和浩特",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "辽宁大学",
+    "code": "10140",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "大连海事大学",
+    "code": "10151",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "延边大学",
+    "code": "10184",
+    "province": "吉林",
+    "city": "延吉",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "东北师范大学",
+    "code": "10200",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "哈尔滨工程大学",
+    "code": "10217",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "东北农业大学",
+    "code": "10224",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "东北林业大学",
+    "code": "10225",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "华东理工大学",
+    "code": "10251",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "东华大学",
+    "code": "10255",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "上海外国语大学",
+    "code": "10271",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "上海财经大学",
+    "code": "10272",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "上海大学",
+    "code": "10280",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "苏州大学",
+    "code": "10285",
+    "province": "江苏",
+    "city": "苏州",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "南京航空航天大学",
+    "code": "10287",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "南京理工大学",
+    "code": "10288",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国矿业大学",
+    "code": "10290",
+    "province": "江苏",
+    "city": "徐州",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "河海大学",
+    "code": "10294",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "江南大学",
+    "code": "10295",
+    "province": "江苏",
+    "city": "无锡",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "南京农业大学",
+    "code": "10307",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国药科大学",
+    "code": "10316",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "南京师范大学",
+    "code": "10319",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "安徽大学",
+    "code": "10357",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "合肥工业大学",
+    "code": "10359",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "福州大学",
+    "code": "10386",
+    "province": "福建",
+    "city": "福州",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "南昌大学",
+    "code": "10403",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国石油大学(华东)",
+    "code": "10425",
+    "province": "山东",
+    "city": "青岛",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "郑州大学",
+    "code": "10459",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "武汉理工大学",
+    "code": "10497",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "华中农业大学",
+    "code": "10504",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "华中师范大学",
+    "code": "10511",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中南财经政法大学",
+    "code": "10520",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "中国地质大学(武汉)",
+    "code": "10491",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "湖南师范大学",
+    "code": "10542",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "暨南大学",
+    "code": "10559",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "华南师范大学",
+    "code": "10574",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "广西大学",
+    "code": "10593",
+    "province": "广西",
+    "city": "南宁",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "海南大学",
+    "code": "10589",
+    "province": "海南",
+    "city": "海口",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "西南交通大学",
+    "code": "10613",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "西南财经大学",
+    "code": "10651",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "四川农业大学",
+    "code": "10626",
+    "province": "四川",
+    "city": "雅安",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "西南大学",
+    "code": "10635",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "贵州大学",
+    "code": "10657",
+    "province": "贵州",
+    "city": "贵阳",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "云南大学",
+    "code": "10673",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "西北大学",
+    "code": "10697",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "长安大学",
+    "code": "10710",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "陕西师范大学",
+    "code": "10718",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "青海大学",
+    "code": "10743",
+    "province": "青海",
+    "city": "西宁",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "宁夏大学",
+    "code": "10749",
+    "province": "宁夏",
+    "city": "银川",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "新疆大学",
+    "code": "10755",
+    "province": "新疆",
+    "city": "乌鲁木齐",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "石河子大学",
+    "code": "10759",
+    "province": "新疆",
+    "city": "石河子",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "西藏大学",
+    "code": "10694",
+    "province": "西藏",
+    "city": "拉萨",
+    "region": "B",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "华北电力大学(保定)",
+    "code": "10079",
+    "province": "河北",
+    "city": "保定",
+    "region": "A",
+    "level": "211",
+    "website": ""
+  },
+  {
+    "name": "北京工商大学",
+    "code": "10011",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京建筑大学",
+    "code": "10016",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京信息科技大学",
+    "code": "10018",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "首都师范大学",
+    "code": "10039",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "首都经济贸易大学",
+    "code": "10038",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京语言大学",
+    "code": "10032",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北方工业大学",
+    "code": "10009",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中国社会科学院大学",
+    "code": "14596",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津工业大学",
+    "code": "10058",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津科技大学",
+    "code": "10057",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津理工大学",
+    "code": "10060",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津师范大学",
+    "code": "10065",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津财经大学",
+    "code": "10070",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津商业大学",
+    "code": "10069",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "燕山大学",
+    "code": "10216",
+    "province": "河北",
+    "city": "秦皇岛",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北大学",
+    "code": "10075",
+    "province": "河北",
+    "city": "保定",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北师范大学",
+    "code": "10094",
+    "province": "河北",
+    "city": "石家庄",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北经贸大学",
+    "code": "10077",
+    "province": "河北",
+    "city": "石家庄",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北科技大学",
+    "code": "10082",
+    "province": "河北",
+    "city": "石家庄",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北工程大学",
+    "code": "10076",
+    "province": "河北",
+    "city": "邯郸",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "石家庄铁道大学",
+    "code": "10107",
+    "province": "河北",
+    "city": "石家庄",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "华北理工大学",
+    "code": "10081",
+    "province": "河北",
+    "city": "唐山",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山西大学",
+    "code": "10108",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中北大学",
+    "code": "10110",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山西财经大学",
+    "code": "10125",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山西师范大学",
+    "code": "10118",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳工业大学",
+    "code": "10142",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳理工大学",
+    "code": "10144",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "大连交通大学",
+    "code": "10150",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "大连工业大学",
+    "code": "10152",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳建筑大学",
+    "code": "10153",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "辽宁工程技术大学",
+    "code": "10147",
+    "province": "辽宁",
+    "city": "阜新",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "辽宁科技大学",
+    "code": "10146",
+    "province": "辽宁",
+    "city": "鞍山",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳师范大学",
+    "code": "10166",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "辽宁师范大学",
+    "code": "10165",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳农业大学",
+    "code": "10157",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "大连大学",
+    "code": "11258",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳大学",
+    "code": "11035",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "长春理工大学",
+    "code": "10186",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "东北电力大学",
+    "code": "10188",
+    "province": "吉林",
+    "city": "吉林",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "吉林农业大学",
+    "code": "10193",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "长春工业大学",
+    "code": "10190",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "吉林师范大学",
+    "code": "10203",
+    "province": "吉林",
+    "city": "四平",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北华大学",
+    "code": "10201",
+    "province": "吉林",
+    "city": "吉林",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "黑龙江大学",
+    "code": "10212",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "哈尔滨理工大学",
+    "code": "10214",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "哈尔滨商业大学",
+    "code": "10240",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "东北石油大学",
+    "code": "10220",
+    "province": "黑龙江",
+    "city": "大庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "黑龙江科技大学",
+    "code": "10219",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "齐齐哈尔大学",
+    "code": "10232",
+    "province": "黑龙江",
+    "city": "齐齐哈尔",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "哈尔滨师范大学",
+    "code": "10231",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海理工大学",
+    "code": "10252",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海海事大学",
+    "code": "10254",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海师范大学",
+    "code": "10270",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海对外经贸大学",
+    "code": "10273",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "华东政法大学",
+    "code": "10276",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海工程技术大学",
+    "code": "10856",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京邮电大学",
+    "code": "10293",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京信息工程大学",
+    "code": "10300",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京工业大学",
+    "code": "10291",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京林业大学",
+    "code": "10298",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江苏大学",
+    "code": "10299",
+    "province": "江苏",
+    "city": "镇江",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京财经大学",
+    "code": "10327",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "扬州大学",
+    "code": "11117",
+    "province": "江苏",
+    "city": "扬州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江苏师范大学",
+    "code": "10320",
+    "province": "江苏",
+    "city": "徐州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京审计大学",
+    "code": "11287",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "常州大学",
+    "code": "10292",
+    "province": "江苏",
+    "city": "常州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江苏科技大学",
+    "code": "10289",
+    "province": "江苏",
+    "city": "镇江",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南通大学",
+    "code": "10304",
+    "province": "江苏",
+    "city": "南通",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "杭州电子科技大学",
+    "code": "10336",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江工业大学",
+    "code": "10337",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江理工大学",
+    "code": "10338",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江师范大学",
+    "code": "10345",
+    "province": "浙江",
+    "city": "金华",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "宁波大学",
+    "code": "11646",
+    "province": "浙江",
+    "city": "宁波",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江财经大学",
+    "code": "11482",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江工商大学",
+    "code": "10353",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "温州大学",
+    "code": "10351",
+    "province": "浙江",
+    "city": "温州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "杭州师范大学",
+    "code": "10346",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中国计量大学",
+    "code": "10356",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽工业大学",
+    "code": "10360",
+    "province": "安徽",
+    "city": "马鞍山",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽理工大学",
+    "code": "10361",
+    "province": "安徽",
+    "city": "淮南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽师范大学",
+    "code": "10370",
+    "province": "安徽",
+    "city": "芜湖",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽财经大学",
+    "code": "10378",
+    "province": "安徽",
+    "city": "蚌埠",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽建筑大学",
+    "code": "10878",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽农业大学",
+    "code": "10364",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "福建师范大学",
+    "code": "10394",
+    "province": "福建",
+    "city": "福州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "华侨大学",
+    "code": "10385",
+    "province": "福建",
+    "city": "泉州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "福建农林大学",
+    "code": "10389",
+    "province": "福建",
+    "city": "福州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "集美大学",
+    "code": "10390",
+    "province": "福建",
+    "city": "厦门",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "闽南师范大学",
+    "code": "10402",
+    "province": "福建",
+    "city": "漳州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江西财经大学",
+    "code": "10421",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江西理工大学",
+    "code": "10407",
+    "province": "江西",
+    "city": "赣州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "华东交通大学",
+    "code": "10404",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江西师范大学",
+    "code": "10414",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "东华理工大学",
+    "code": "10405",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南昌航空大学",
+    "code": "10406",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江西农业大学",
+    "code": "10410",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "济南大学",
+    "code": "10427",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "青岛大学",
+    "code": "11065",
+    "province": "山东",
+    "city": "青岛",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东科技大学",
+    "code": "10424",
+    "province": "山东",
+    "city": "青岛",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东财经大学",
+    "code": "10456",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东师范大学",
+    "code": "10445",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "曲阜师范大学",
+    "code": "10446",
+    "province": "山东",
+    "city": "曲阜",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "青岛科技大学",
+    "code": "10426",
+    "province": "山东",
+    "city": "青岛",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "青岛理工大学",
+    "code": "10429",
+    "province": "山东",
+    "city": "青岛",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东理工大学",
+    "code": "10433",
+    "province": "山东",
+    "city": "淄博",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东建筑大学",
+    "code": "10430",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东农业大学",
+    "code": "10434",
+    "province": "山东",
+    "city": "泰安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "烟台大学",
+    "code": "11066",
+    "province": "山东",
+    "city": "烟台",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "鲁东大学",
+    "code": "10451",
+    "province": "山东",
+    "city": "烟台",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南大学",
+    "code": "10475",
+    "province": "河南",
+    "city": "开封",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南理工大学",
+    "code": "10460",
+    "province": "河南",
+    "city": "焦作",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南科技大学",
+    "code": "10464",
+    "province": "河南",
+    "city": "洛阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南师范大学",
+    "code": "10476",
+    "province": "河南",
+    "city": "新乡",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "华北水利水电大学",
+    "code": "10078",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南工业大学",
+    "code": "10463",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南农业大学",
+    "code": "10466",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南财经政法大学",
+    "code": "10484",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中原工学院",
+    "code": "10465",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "武汉科技大学",
+    "code": "10488",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北大学",
+    "code": "10512",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北工业大学",
+    "code": "10500",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "三峡大学",
+    "code": "10517",
+    "province": "湖北",
+    "city": "宜昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中南民族大学",
+    "code": "10524",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "武汉工程大学",
+    "code": "10490",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "长江大学",
+    "code": "10489",
+    "province": "湖北",
+    "city": "荆州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "武汉纺织大学",
+    "code": "10495",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北师范大学",
+    "code": "10513",
+    "province": "湖北",
+    "city": "黄石",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湘潭大学",
+    "code": "10530",
+    "province": "湖南",
+    "city": "湘潭",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "长沙理工大学",
+    "code": "10536",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖南科技大学",
+    "code": "10534",
+    "province": "湖南",
+    "city": "湘潭",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖南工业大学",
+    "code": "11535",
+    "province": "湖南",
+    "city": "株洲",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖南农业大学",
+    "code": "10537",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南华大学",
+    "code": "10555",
+    "province": "湖南",
+    "city": "衡阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中南林业科技大学",
+    "code": "10538",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖南工商大学",
+    "code": "10554",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "深圳大学",
+    "code": "10590",
+    "province": "广东",
+    "city": "深圳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广东工业大学",
+    "code": "11845",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广州大学",
+    "code": "11078",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广东财经大学",
+    "code": "10592",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广东海洋大学",
+    "code": "10566",
+    "province": "广东",
+    "city": "湛江",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广东技术师范大学",
+    "code": "10588",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "五邑大学",
+    "code": "11349",
+    "province": "广东",
+    "city": "江门",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "佛山科学技术学院",
+    "code": "11847",
+    "province": "广东",
+    "city": "佛山",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "重庆邮电大学",
+    "code": "10617",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "重庆交通大学",
+    "code": "10618",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "重庆理工大学",
+    "code": "11660",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "重庆师范大学",
+    "code": "10637",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "重庆工商大学",
+    "code": "10652",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西南政法大学",
+    "code": "10652",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西南石油大学",
+    "code": "10615",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "成都理工大学",
+    "code": "10616",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西南科技大学",
+    "code": "10619",
+    "province": "四川",
+    "city": "绵阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "成都信息工程大学",
+    "code": "10621",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "四川师范大学",
+    "code": "10636",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西华大学",
+    "code": "10623",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西华师范大学",
+    "code": "10638",
+    "province": "四川",
+    "city": "南充",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "四川轻化工大学",
+    "code": "10622",
+    "province": "四川",
+    "city": "自贡",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安理工大学",
+    "code": "10700",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安建筑科技大学",
+    "code": "10703",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安科技大学",
+    "code": "10704",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安邮电大学",
+    "code": "11664",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安工业大学",
+    "code": "10702",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安石油大学",
+    "code": "10705",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "陕西科技大学",
+    "code": "10708",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安工程大学",
+    "code": "10709",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京联合大学",
+    "code": "11417",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京物资学院",
+    "code": "10037",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京印刷学院",
+    "code": "10015",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津城建大学",
+    "code": "10792",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津职业技术师范大学",
+    "code": "10066",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北农业大学",
+    "code": "10086",
+    "province": "河北",
+    "city": "保定",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北医科大学",
+    "code": "10089",
+    "province": "河北",
+    "city": "石家庄",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "承德医学院",
+    "code": "10093",
+    "province": "河北",
+    "city": "承德",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北地质大学",
+    "code": "10077",
+    "province": "河北",
+    "city": "石家庄",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "太原科技大学",
+    "code": "10109",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山西农业大学",
+    "code": "10113",
+    "province": "山西",
+    "city": "太谷",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山西医科大学",
+    "code": "10114",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳化工大学",
+    "code": "10149",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "大连民族大学",
+    "code": "12026",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "锦州医科大学",
+    "code": "10160",
+    "province": "辽宁",
+    "city": "锦州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳航空航天大学",
+    "code": "10143",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "吉林化工学院",
+    "code": "10192",
+    "province": "吉林",
+    "city": "吉林",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "长春大学",
+    "code": "11726",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "吉林建筑大学",
+    "code": "10191",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "佳木斯大学",
+    "code": "10222",
+    "province": "黑龙江",
+    "city": "佳木斯",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "黑龙江八一农垦大学",
+    "code": "10223",
+    "province": "黑龙江",
+    "city": "大庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "哈尔滨医科大学",
+    "code": "10226",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海应用技术大学",
+    "code": "10259",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海电力大学",
+    "code": "10256",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海海洋大学",
+    "code": "10264",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海中医药大学",
+    "code": "10268",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "徐州医科大学",
+    "code": "10313",
+    "province": "江苏",
+    "city": "徐州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京中医药大学",
+    "code": "10315",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "苏州科技大学",
+    "code": "10332",
+    "province": "江苏",
+    "city": "苏州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "盐城工学院",
+    "code": "10305",
+    "province": "江苏",
+    "city": "盐城",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "淮阴工学院",
+    "code": "11049",
+    "province": "江苏",
+    "city": "淮安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江农林大学",
+    "code": "10341",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江海洋大学",
+    "code": "10340",
+    "province": "浙江",
+    "city": "舟山",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江中医药大学",
+    "code": "10344",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖州师范学院",
+    "code": "10347",
+    "province": "浙江",
+    "city": "湖州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽医科大学",
+    "code": "10366",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽中医药大学",
+    "code": "10369",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安徽工程大学",
+    "code": "10363",
+    "province": "安徽",
+    "city": "芜湖",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "淮北师范大学",
+    "code": "10373",
+    "province": "安徽",
+    "city": "淮北",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "福建工程学院",
+    "code": "10388",
+    "province": "福建",
+    "city": "福州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "闽江学院",
+    "code": "10395",
+    "province": "福建",
+    "city": "福州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "景德镇陶瓷大学",
+    "code": "10408",
+    "province": "江西",
+    "city": "景德镇",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "赣南师范大学",
+    "code": "10418",
+    "province": "江西",
+    "city": "赣州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "井冈山大学",
+    "code": "10419",
+    "province": "江西",
+    "city": "吉安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东中医药大学",
+    "code": "10441",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "聊城大学",
+    "code": "10447",
+    "province": "山东",
+    "city": "聊城",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "临沂大学",
+    "code": "10452",
+    "province": "山东",
+    "city": "临沂",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "齐鲁工业大学",
+    "code": "10431",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "郑州轻工业大学",
+    "code": "10462",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南中医药大学",
+    "code": "10471",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "信阳师范大学",
+    "code": "10477",
+    "province": "河南",
+    "city": "信阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "洛阳师范学院",
+    "code": "10482",
+    "province": "河南",
+    "city": "洛阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北民族大学",
+    "code": "10517",
+    "province": "湖北",
+    "city": "恩施",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江汉大学",
+    "code": "11072",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "武汉轻工大学",
+    "code": "10496",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北经济学院",
+    "code": "11600",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "吉首大学",
+    "code": "10531",
+    "province": "湖南",
+    "city": "吉首",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖南理工学院",
+    "code": "10543",
+    "province": "湖南",
+    "city": "岳阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "衡阳师范学院",
+    "code": "10546",
+    "province": "湖南",
+    "city": "衡阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广东药科大学",
+    "code": "10573",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广东外语外贸大学",
+    "code": "10587",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "东莞理工学院",
+    "code": "11819",
+    "province": "广东",
+    "city": "东莞",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "仲恺农业工程学院",
+    "code": "10564",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "岭南师范学院",
+    "code": "10579",
+    "province": "广东",
+    "city": "湛江",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "重庆科技大学",
+    "code": "11551",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "重庆文理学院",
+    "code": "10642",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "四川外国语大学",
+    "code": "10650",
+    "province": "重庆",
+    "city": "重庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西南医科大学",
+    "code": "10632",
+    "province": "四川",
+    "city": "泸州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "成都大学",
+    "code": "11079",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "四川理工学院",
+    "code": "10622",
+    "province": "四川",
+    "city": "自贡",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "绵阳师范学院",
+    "code": "10639",
+    "province": "四川",
+    "city": "绵阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安外国语大学",
+    "code": "10724",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "延安大学",
+    "code": "10719",
+    "province": "陕西",
+    "city": "延安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安财经大学",
+    "code": "11560",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "宝鸡文理学院",
+    "code": "10721",
+    "province": "陕西",
+    "city": "宝鸡",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "内蒙古科技大学",
+    "code": "10127",
+    "province": "内蒙古",
+    "city": "包头",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "内蒙古工业大学",
+    "code": "10128",
+    "province": "内蒙古",
+    "city": "呼和浩特",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "内蒙古师范大学",
+    "code": "10135",
+    "province": "内蒙古",
+    "city": "呼和浩特",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "内蒙古农业大学",
+    "code": "10129",
+    "province": "内蒙古",
+    "city": "呼和浩特",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "内蒙古民族大学",
+    "code": "10136",
+    "province": "内蒙古",
+    "city": "通辽",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "内蒙古财经大学",
+    "code": "10139",
+    "province": "内蒙古",
+    "city": "呼和浩特",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "桂林电子科技大学",
+    "code": "10595",
+    "province": "广西",
+    "city": "桂林",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "桂林理工大学",
+    "code": "10596",
+    "province": "广西",
+    "city": "桂林",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广西科技大学",
+    "code": "10594",
+    "province": "广西",
+    "city": "柳州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广西师范大学",
+    "code": "10602",
+    "province": "广西",
+    "city": "桂林",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广西民族大学",
+    "code": "10608",
+    "province": "广西",
+    "city": "南宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广西医科大学",
+    "code": "10598",
+    "province": "广西",
+    "city": "南宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "桂林医学院",
+    "code": "10601",
+    "province": "广西",
+    "city": "桂林",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广西财经学院",
+    "code": "11548",
+    "province": "广西",
+    "city": "南宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "海南师范大学",
+    "code": "11658",
+    "province": "海南",
+    "city": "海口",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "海南热带海洋学院",
+    "code": "11100",
+    "province": "海南",
+    "city": "三亚",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "贵州师范大学",
+    "code": "10663",
+    "province": "贵州",
+    "city": "贵阳",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "贵州民族大学",
+    "code": "10672",
+    "province": "贵州",
+    "city": "贵阳",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "贵州财经大学",
+    "code": "10671",
+    "province": "贵州",
+    "city": "贵阳",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "遵义医科大学",
+    "code": "10661",
+    "province": "贵州",
+    "city": "遵义",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "贵州医科大学",
+    "code": "10660",
+    "province": "贵州",
+    "city": "贵阳",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "昆明理工大学",
+    "code": "10674",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "云南师范大学",
+    "code": "10681",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "云南财经大学",
+    "code": "10689",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "云南民族大学",
+    "code": "10691",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西南林业大学",
+    "code": "10677",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "云南农业大学",
+    "code": "10676",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "昆明医科大学",
+    "code": "10678",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "大理大学",
+    "code": "10679",
+    "province": "云南",
+    "city": "大理",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西藏民族大学",
+    "code": "10695",
+    "province": "西藏",
+    "city": "咸阳",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西藏农牧学院",
+    "code": "10693",
+    "province": "西藏",
+    "city": "林芝",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "兰州理工大学",
+    "code": "10731",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "兰州交通大学",
+    "code": "10732",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西北师范大学",
+    "code": "10736",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "甘肃农业大学",
+    "code": "10733",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "甘肃政法大学",
+    "code": "10726",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "兰州财经大学",
+    "code": "10741",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天水师范学院",
+    "code": "10739",
+    "province": "甘肃",
+    "city": "天水",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "青海师范大学",
+    "code": "10746",
+    "province": "青海",
+    "city": "西宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "青海民族大学",
+    "code": "10748",
+    "province": "青海",
+    "city": "西宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北方民族大学",
+    "code": "11407",
+    "province": "宁夏",
+    "city": "银川",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "宁夏医科大学",
+    "code": "10752",
+    "province": "宁夏",
+    "city": "银川",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "新疆农业大学",
+    "code": "10758",
+    "province": "新疆",
+    "city": "乌鲁木齐",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "新疆师范大学",
+    "code": "10762",
+    "province": "新疆",
+    "city": "乌鲁木齐",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "新疆医科大学",
+    "code": "10760",
+    "province": "新疆",
+    "city": "乌鲁木齐",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "新疆财经大学",
+    "code": "10766",
+    "province": "新疆",
+    "city": "乌鲁木齐",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "塔里木大学",
+    "code": "10757",
+    "province": "新疆",
+    "city": "阿拉尔",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "喀什大学",
+    "code": "10763",
+    "province": "新疆",
+    "city": "喀什",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "伊犁师范大学",
+    "code": "10764",
+    "province": "新疆",
+    "city": "伊宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京农学院",
+    "code": "10020",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津外国语大学",
+    "code": "10068",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津中医药大学",
+    "code": "10063",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河北北方学院",
+    "code": "10092",
+    "province": "河北",
+    "city": "张家口",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "华北科技学院",
+    "code": "11104",
+    "province": "河北",
+    "city": "廊坊",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "防灾科技学院",
+    "code": "11775",
+    "province": "河北",
+    "city": "廊坊",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "太原师范学院",
+    "code": "10119",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山西中医药大学",
+    "code": "10809",
+    "province": "山西",
+    "city": "太原",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "长春中医药大学",
+    "code": "10199",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "吉林财经大学",
+    "code": "10207",
+    "province": "吉林",
+    "city": "长春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "黑龙江中医药大学",
+    "code": "10228",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "牡丹江师范学院",
+    "code": "10233",
+    "province": "黑龙江",
+    "city": "牡丹江",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海政法学院",
+    "code": "11835",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海体育大学",
+    "code": "10277",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京工程学院",
+    "code": "11276",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江苏海洋大学",
+    "code": "10324",
+    "province": "江苏",
+    "city": "连云港",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "绍兴文理学院",
+    "code": "10349",
+    "province": "浙江",
+    "city": "绍兴",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "台州学院",
+    "code": "10350",
+    "province": "浙江",
+    "city": "台州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "蚌埠医学院",
+    "code": "10367",
+    "province": "安徽",
+    "city": "蚌埠",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "皖南医学院",
+    "code": "10368",
+    "province": "安徽",
+    "city": "芜湖",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "合肥学院",
+    "code": "11059",
+    "province": "安徽",
+    "city": "合肥",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "福建医科大学",
+    "code": "10392",
+    "province": "福建",
+    "city": "福州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "福建中医药大学",
+    "code": "10393",
+    "province": "福建",
+    "city": "福州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "江西中医药大学",
+    "code": "10412",
+    "province": "江西",
+    "city": "南昌",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "宜春学院",
+    "code": "10417",
+    "province": "江西",
+    "city": "宜春",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "潍坊医学院",
+    "code": "10438",
+    "province": "山东",
+    "city": "潍坊",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东第一医科大学",
+    "code": "10439",
+    "province": "山东",
+    "city": "济南",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "山东工商学院",
+    "code": "11688",
+    "province": "山东",
+    "city": "烟台",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "新乡医学院",
+    "code": "10472",
+    "province": "河南",
+    "city": "新乡",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河南工程学院",
+    "code": "11517",
+    "province": "河南",
+    "city": "郑州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南阳师范学院",
+    "code": "10481",
+    "province": "河南",
+    "city": "南阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北中医药大学",
+    "code": "10507",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北汽车工业学院",
+    "code": "10525",
+    "province": "湖北",
+    "city": "十堰",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖南中医药大学",
+    "code": "10541",
+    "province": "湖南",
+    "city": "长沙",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖南工程学院",
+    "code": "11342",
+    "province": "湖南",
+    "city": "湘潭",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广东医科大学",
+    "code": "10571",
+    "province": "广东",
+    "city": "湛江",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广州医科大学",
+    "code": "10570",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "汕头大学",
+    "code": "10560",
+    "province": "广东",
+    "city": "汕头",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "成都中医药大学",
+    "code": "10633",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "川北医学院",
+    "code": "10634",
+    "province": "四川",
+    "city": "南充",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安医学院",
+    "code": "10723",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西北政法大学",
+    "code": "10726",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "渤海大学",
+    "code": "10167",
+    "province": "辽宁",
+    "city": "锦州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "沈阳药科大学",
+    "code": "10163",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "大连外国语大学",
+    "code": "10172",
+    "province": "辽宁",
+    "city": "大连",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "辽宁中医药大学",
+    "code": "10162",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京医科大学",
+    "code": "10312",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "温州医科大学",
+    "code": "10343",
+    "province": "浙江",
+    "city": "温州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "浙江科技大学",
+    "code": "11057",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "嘉兴大学",
+    "code": "10354",
+    "province": "浙江",
+    "city": "嘉兴",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "安庆师范大学",
+    "code": "10372",
+    "province": "安徽",
+    "city": "安庆",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "阜阳师范大学",
+    "code": "10371",
+    "province": "安徽",
+    "city": "阜阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中国民航大学",
+    "code": "10059",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京电子科技学院",
+    "code": "10018",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海音乐学院",
+    "code": "10278",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南京艺术学院",
+    "code": "10331",
+    "province": "江苏",
+    "city": "南京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中国美术学院",
+    "code": "10355",
+    "province": "浙江",
+    "city": "杭州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广州美术学院",
+    "code": "10586",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "四川音乐学院",
+    "code": "10654",
+    "province": "四川",
+    "city": "成都",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安美术学院",
+    "code": "10729",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "鲁迅美术学院",
+    "code": "10178",
+    "province": "辽宁",
+    "city": "沈阳",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "武汉音乐学院",
+    "code": "10523",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "星海音乐学院",
+    "code": "10587",
+    "province": "广东",
+    "city": "广州",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "天津美术学院",
+    "code": "10073",
+    "province": "天津",
+    "city": "天津",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "湖北美术学院",
+    "code": "10523",
+    "province": "湖北",
+    "city": "武汉",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "西安音乐学院",
+    "code": "10728",
+    "province": "陕西",
+    "city": "西安",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京电影学院",
+    "code": "10050",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中央戏剧学院",
+    "code": "10048",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "上海戏剧学院",
+    "code": "10279",
+    "province": "上海",
+    "city": "上海",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "中国戏曲学院",
+    "code": "10049",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北京舞蹈学院",
+    "code": "10051",
+    "province": "北京",
+    "city": "北京",
+    "region": "A",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "贵阳学院",
+    "code": "10976",
+    "province": "贵州",
+    "city": "贵阳",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "黔南民族师范学院",
+    "code": "10670",
+    "province": "贵州",
+    "city": "都匀",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "云南中医药大学",
+    "code": "10680",
+    "province": "云南",
+    "city": "昆明",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "曲靖师范学院",
+    "code": "10684",
+    "province": "云南",
+    "city": "曲靖",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "玉溪师范学院",
+    "code": "10685",
+    "province": "云南",
+    "city": "玉溪",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "红河学院",
+    "code": "10687",
+    "province": "云南",
+    "city": "蒙自",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "甘肃中医药大学",
+    "code": "10735",
+    "province": "甘肃",
+    "city": "兰州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "河西学院",
+    "code": "10740",
+    "province": "甘肃",
+    "city": "张掖",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "陇东学院",
+    "code": "10738",
+    "province": "甘肃",
+    "city": "庆阳",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "宁夏师范学院",
+    "code": "10753",
+    "province": "宁夏",
+    "city": "固原",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "北方民族大学",
+    "code": "11407",
+    "province": "宁夏",
+    "city": "银川",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "百色学院",
+    "code": "10609",
+    "province": "广西",
+    "city": "百色",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "右江民族医学院",
+    "code": "10599",
+    "province": "广西",
+    "city": "百色",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "广西中医药大学",
+    "code": "10600",
+    "province": "广西",
+    "city": "南宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "南宁师范大学",
+    "code": "10603",
+    "province": "广西",
+    "city": "南宁",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "玉林师范学院",
+    "code": "10606",
+    "province": "广西",
+    "city": "玉林",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "贺州学院",
+    "code": "11838",
+    "province": "广西",
+    "city": "贺州",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  },
+  {
+    "name": "海南医学院",
+    "code": "11810",
+    "province": "海南",
+    "city": "海口",
+    "region": "B",
+    "level": "双非",
+    "website": ""
+  }
+]
